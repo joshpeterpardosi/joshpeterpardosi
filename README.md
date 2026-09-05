@@ -9,15 +9,41 @@
 
 ---
 
-<h3 align="center">Stack</h3>
+<h3 align="center">🚀 Stack</h3>
 <p align="center">
-<img height="32" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img height="32" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-<img height="32" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img height="32" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img height="32" src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" />
-<img height="32" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-<img height="32" src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black" />
-<img height="32" src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logoColor=white" />
-<img height="32" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img height="36" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;&nbsp;
+<img height="36" alt="SQL / PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />&nbsp;&nbsp;
+<img height="36" alt="pandas" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />&nbsp;&nbsp;
+<img height="36" alt="NumPy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" />&nbsp;&nbsp;
+<img height="36" alt="scikit-learn" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" />&nbsp;&nbsp;
+<img height="36" alt="DuckDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/duckdb/duckdb-original.svg" />&nbsp;&nbsp;
+<img height="36" alt="Streamlit" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" />&nbsp;&nbsp;
+<img height="36" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
 </p>
+<p align="center"><sub>also SciPy · Power BI · Tableau · dbt · BigQuery</sub></p>
+
+---
+
+<h3 align="center">🔨 Projects</h3>
+
+<p align="center">
+<a href="https://github.com/joshpeterpardosi/churn-mlops-forecasting-ops"><strong>churn-mlops-forecasting-ops</strong></a><br>
+End-to-end MLOps loop — LightGBM churn model at ROC-AUC 0.8401, threshold chosen by expected cost rather than the 0.5 default. Dagster, MLflow, FastAPI, Evidently drift-triggered retraining. 107 tests in CI.
+</p>
+
+<p align="center">
+<a href="https://github.com/joshpeterpardosi/real-time-event-pipeline"><strong>real-time-event-pipeline</strong></a><br>
+Streaming fraud detection — Kafka/Redpanda into ClickHouse, XGBoost at precision 0.856 / recall 0.786 on a held-out split, behind a release gate that fails training below the bar. Grafana and Streamlit dashboards, four ADRs.
+</p>
+
+<p align="center">
+<a href="https://github.com/joshpeterpardosi/ab-test-marketing-analysis"><strong>ab-test-marketing-analysis</strong></a><br>
+588K-user ad-vs-PSA experiment. A statistically robust 43% relative lift in conversion — and the finding that it is still marginally loss-making at mid-range cost assumptions. Robustness checks and cost sensitivity included.
+</p>
+
+<p align="center">
+<a href="https://github.com/joshpeterpardosi/ecommerce-funnel-retention"><strong>ecommerce-funnel-retention</strong></a><br>
+Funnel, cohort retention and RFM segmentation over 500K clickstream events — DuckDB on Parquet behind a four-page Streamlit dashboard. Synthetic data, generated and documented in-repo.
+</p>
+
+<p align="center"><sub><a href="https://github.com/joshpeterpardosi?tab=repositories">All repositories →</a></sub></p>
