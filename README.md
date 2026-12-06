@@ -3,8 +3,8 @@
 <pre>
 01  WHOAMI  ────────────────────────────────────────────────────────────────────────
 
-    Computer Science grad from Batam, Indonesia (Universitas Sumatera Utara, '27).
-    I write SQL, work in Python, and I'm learning security.
+    Final-year Computer Science student at Universitas Sumatera Utara, from Batam.
+    Graduating January 2027. I write SQL, work in Python, and I'm learning security.
     Three years of tutoring math taught me to explain the answer, not just give it.
 
 02  NOW  ───────────────────────────────────────────────────────────────────────────
