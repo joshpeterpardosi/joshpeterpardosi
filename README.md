@@ -7,7 +7,7 @@
 ║ me to explain the answer, not just give it.  ║  ┃   ┗━━ Math tutor for UTBK, 3+ years
 ║                                              ║  ┣━━ learning
 ║ Open to Data Analyst and Security roles.     ║  ┃   ┣━━ SQL and Python, daily
-║ Say hi on <a href="https://www.linkedin.com/in/josh-peter-pardosi-44ab612aa/">LinkedIn</a>.                          ║  ┃   ┣━━ Security and SOC
+║ Say hi on <a href="https://www.linkedin.com/in/joshpeterpardosi/">LinkedIn</a>.                          ║  ┃   ┣━━ Security and SOC
 ╚══════════════════════════════════════════════╝  ┃   ┗━━ Rust
                                                   ┗━━ building
                                                       ┗━━ first repos landing soon
