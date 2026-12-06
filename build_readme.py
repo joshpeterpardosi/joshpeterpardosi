@@ -47,7 +47,7 @@ def build():
     lines = (
         section(1, "whoami", [
             "    Final-year Computer Science student at Universitas Sumatera Utara, from Batam.",
-            "    Graduating January 2027. I write SQL, work in Python, and I'm learning security.",
+            "    I write SQL, work in Python, and I'm learning security.",
             "    Three years of tutoring math taught me to explain the answer, not just give it.",
         ])
         + section(2, "now", [
